@@ -1,0 +1,1 @@
+"""Continuous Multimodal Cognitive Reservoir."""

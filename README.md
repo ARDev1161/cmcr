@@ -21,4 +21,6 @@ Continuous evolution is an engineering property, not evidence of consciousness, 
 - [M0 architecture and interfaces](docs/m0-design.md)
 - [M0 experimental protocol and acceptance criteria](docs/m0-experiments.md)
 
-Status: **research and design draft**, 2026-12-18. No empirical performance results yet. The initial design reconstructs the previous M0 specification from available discussion; proposed engineering defaults and thresholds remain reviewable.
+Status: **CPU core preview**, 2026-12-19. No comparative task results yet. The initial design reconstructs the previous M0 specification from available discussion; proposed engineering defaults and thresholds remain reviewable.
+
+The isolated CPU preview is described in [M0-A core and smoke commands](docs/m0-core-preview.md). It implements the fixed-clock recurrent kernel and local spherical graph, not the experimental comparator matrix.
