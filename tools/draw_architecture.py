@@ -75,7 +75,8 @@ cx,cy,r=800,431,205
 out(f'<circle cx="{cx}" cy="{cy}" r="277" fill="url(#glow)"/>')
 out(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#shell)" stroke="#4d8b9f" stroke-width="1.45"/>')
 p=[point(i) for i in range(N)]; v=[rot(q) for q in p]
-ports=[(.577,.577,.577),(-.577,-.577,.577),(.577,-.577,-.577),(-.577,.577,-.577)]
+ports=[tuple(c/sqrt(3) for c in v) for v in [(1,1,1),(-1,-1,1),(1,-1,-1),(-1,1,-1)]]
+assert all(abs(dot(x,y)+1/3)<1e-12 for i,x in enumerate(ports) for y in ports[i+1:])
 def proj(q):x,y,z=q;s=(1+.085*z);return (cx+r*x*s,cy-r*y*s)
 def line3(a,b,col,op,w):
     x,y=proj(a); xx,yy=proj(b)
@@ -96,7 +97,7 @@ for i in sorted(range(N),key=lambda i:v[i][2]):
     op=(.86+.11*dep if hot else .48+.46*dep) if dep>=0 else (.46 if hot else .20)
     size=(3.3+1.15*max(0,dep)) if hot else (1.3+1.13*max(0,dep))
     out(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{size:.2f}" fill="{col}" opacity="{op:.2f}"/>')
-text(cx,660,"Узлы связаны локально; порты показаны цветом условно.",14,"#b3cedd",400,"middle")
+text(cx,660,"Четыре центра портов — вершины тетраэдра, угол между ними 109,47°.",14,"#b3cedd",400,"middle")
 text(cx,683,"Работает ядро состояния; входные и выходные порты пока не подключены.",13,"#9ab6ca",400,"middle")
 path("M 55 712 H 1545","#36516b",1)
 for x,w,title,d1,d2 in [
@@ -121,7 +122,7 @@ out('''<defs>
  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8aa6c7"/></marker></defs>''')
 out('<rect width="1600" height="730" fill="#0c1929"/><g font-family="DejaVu Sans, sans-serif">')
 text(54,67,"CMCR / Где ставить ввод и считывание",33,"#f3f8ff",700)
-text(56,103,"Две гипотезы для одного входа. Цвет обозначает роль узла, а не силу сигнала.",17,"#b6ccdb")
+text(56,103,"Одна из четырёх групп показана крупно. Её центр — одна из вершин тетраэдра.",17,"#b6ccdb")
 for x,title,subtitle in [(55,"A   Ввод в пятне, считывание кольцом","Первый кандидат · один полюс и зазор между узлами"),
                          (815,"B   Считывание на противоположной стороне","Контроль · диаметрально противоположные центры пятен")]:
     rect(x,135,730,463,"#122339","#2e4561",16)

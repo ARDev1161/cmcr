@@ -5,7 +5,7 @@
  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8aa6c7"/></marker></defs>
 <rect width="1600" height="730" fill="#0c1929"/><g font-family="DejaVu Sans, sans-serif">
 <text x="54" y="67" fill="#f3f8ff" font-size="33" font-weight="700" text-anchor="start" letter-spacing="0">CMCR / Где ставить ввод и считывание</text>
-<text x="56" y="103" fill="#b6ccdb" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Две гипотезы для одного входа. Цвет обозначает роль узла, а не силу сигнала.</text>
+<text x="56" y="103" fill="#b6ccdb" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Одна из четырёх групп показана крупно. Её центр — одна из вершин тетраэдра.</text>
 <rect x="55" y="135" width="730" height="463" rx="16" fill="#122339" stroke="#2e4561"/>
 <text x="81" y="174" fill="#e6f6ff" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">A   Ввод в пятне, считывание кольцом</text>
 <text x="81" y="202" fill="#a8c7db" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Первый кандидат · один полюс и зазор между узлами</text>
