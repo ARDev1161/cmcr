@@ -24,3 +24,5 @@ Continuous evolution is an engineering property, not evidence of consciousness, 
 Status: **CPU core preview**, 2026-12-19. No comparative task results yet. The initial design reconstructs the previous M0 specification from available discussion; proposed engineering defaults and thresholds remain reviewable.
 
 The isolated CPU preview is described in [M0-A core and smoke commands](docs/m0-core-preview.md). It implements the fixed-clock recurrent kernel and local spherical graph, not the experimental comparator matrix.
+
+See the [3D architecture and candidate port layouts](docs/cmcr-architecture-3d.md).
