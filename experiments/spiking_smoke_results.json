@@ -1,0 +1,260 @@
+{
+  "dt_ms": 10,
+  "k": 8,
+  "n": 128,
+  "rows": [
+    {
+      "arm": "frozen",
+      "changed_recurrent_weights": 0,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.8994140625,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 6.93359375,
+          "spike_rate": 0.0693359375
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.8984375,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 6.684112548828125,
+          "spike_rate": 0.06684112548828125
+        },
+        "delayed": {
+          "accuracy": 0.578125,
+          "active_neuron_fraction": 0.927734375,
+          "correct": 148,
+          "episodes": 256,
+          "mean_hz_per_neuron": 7.221031095832586,
+          "spike_rate": 0.07221031095832586
+        },
+        "full": {
+          "accuracy": 0.8203125,
+          "active_neuron_fraction": 0.91455078125,
+          "correct": 210,
+          "episodes": 256,
+          "mean_hz_per_neuron": 7.19871511682868,
+          "spike_rate": 0.0719871511682868
+        }
+      },
+      "seed": 0,
+      "train_end_bce": 0.4734117895364761,
+      "train_start_bce": 0.6882274985313416,
+      "train_steps": 160
+    },
+    {
+      "arm": "joint",
+      "changed_recurrent_weights": 992,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.84375,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 15.685081481933594,
+          "spike_rate": 0.15685081481933594
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.7509765625,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 15.326118562370539,
+          "spike_rate": 0.1532611856237054
+        },
+        "delayed": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.86865234375,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 17.740249540656805,
+          "spike_rate": 0.17740249540656805
+        },
+        "full": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.84228515625,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 16.584014613181353,
+          "spike_rate": 0.16584014613181353
+        }
+      },
+      "seed": 0,
+      "train_end_bce": 1.8185719568464264e-06,
+      "train_start_bce": 0.6928710401058197,
+      "train_steps": 160
+    },
+    {
+      "arm": "frozen",
+      "changed_recurrent_weights": 0,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.8935546875,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 7.942581130191684,
+          "spike_rate": 0.07942581130191684
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.890625,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 7.803535368293524,
+          "spike_rate": 0.07803535368293524
+        },
+        "delayed": {
+          "accuracy": 0.48046875,
+          "active_neuron_fraction": 0.935546875,
+          "correct": 123,
+          "episodes": 256,
+          "mean_hz_per_neuron": 8.304850338026881,
+          "spike_rate": 0.08304850338026881
+        },
+        "full": {
+          "accuracy": 0.56640625,
+          "active_neuron_fraction": 0.923828125,
+          "correct": 145,
+          "episodes": 256,
+          "mean_hz_per_neuron": 7.9734801314771175,
+          "spike_rate": 0.07973480131477118
+        }
+      },
+      "seed": 1,
+      "train_end_bce": 0.6602796971797943,
+      "train_start_bce": 0.6924486100673676,
+      "train_steps": 160
+    },
+    {
+      "arm": "joint",
+      "changed_recurrent_weights": 1015,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.765625,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 22.85823794081807,
+          "spike_rate": 0.2285823794081807
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.65625,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 20.457077119499445,
+          "spike_rate": 0.20457077119499445
+        },
+        "delayed": {
+          "accuracy": 0.92578125,
+          "active_neuron_fraction": 0.765625,
+          "correct": 237,
+          "episodes": 256,
+          "mean_hz_per_neuron": 24.53715018928051,
+          "spike_rate": 0.2453715018928051
+        },
+        "full": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.765625,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 22.56412459537387,
+          "spike_rate": 0.2256412459537387
+        }
+      },
+      "seed": 1,
+      "train_end_bce": 9.539347229292616e-05,
+      "train_start_bce": 0.6935386657714844,
+      "train_steps": 160
+    },
+    {
+      "arm": "frozen",
+      "changed_recurrent_weights": 0,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.8701171875,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 8.545303344726562,
+          "spike_rate": 0.08545303344726562
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.87158203125,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 8.320617629215121,
+          "spike_rate": 0.08320617629215121
+        },
+        "delayed": {
+          "accuracy": 0.74609375,
+          "active_neuron_fraction": 0.93896484375,
+          "correct": 191,
+          "episodes": 256,
+          "mean_hz_per_neuron": 9.101104736328125,
+          "spike_rate": 0.09101104736328125
+        },
+        "full": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.9130859375,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 8.972835587337613,
+          "spike_rate": 0.08972835587337613
+        }
+      },
+      "seed": 2,
+      "train_end_bce": 0.013288075756281614,
+      "train_start_bce": 0.6885843753814698,
+      "train_steps": 160
+    },
+    {
+      "arm": "joint",
+      "changed_recurrent_weights": 979,
+      "eval": {
+        "a_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.802734375,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 19.696617033332586,
+          "spike_rate": 0.19696617033332586
+        },
+        "b_only": {
+          "accuracy": 0.5,
+          "active_neuron_fraction": 0.7314453125,
+          "correct": 128,
+          "episodes": 256,
+          "mean_hz_per_neuron": 20.550918951630592,
+          "spike_rate": 0.20550918951630592
+        },
+        "delayed": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.82080078125,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 23.827997967600822,
+          "spike_rate": 0.23827997967600822
+        },
+        "full": {
+          "accuracy": 1.0,
+          "active_neuron_fraction": 0.8125,
+          "correct": 256,
+          "episodes": 256,
+          "mean_hz_per_neuron": 21.45795812830329,
+          "spike_rate": 0.2145795812830329
+        }
+      },
+      "seed": 2,
+      "train_end_bce": 1.2656270519073587e-05,
+      "train_start_bce": 0.6934390902519226,
+      "train_steps": 160
+    }
+  ],
+  "torch": "2.9.1+cpu"
+}
