@@ -1,0 +1,61 @@
+name: Hosted CPU checks
+
+on:
+  push:
+    branches: [exp/m0-hosted-ci]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cmcr-hosted-cpu-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONPATH: 'src:.'
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONHASHSEED: '0'
+
+jobs:
+  cpu:
+    name: CPU checks (${{ matrix.arch }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: x86_64
+          - runner: ubuntu-24.04-arm
+            arch: aarch64
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install CPU dependencies
+        env:
+          EXPECTED_ARCH: ${{ matrix.arch }}
+        run: |
+          test "$(uname -m)" = "$EXPECTED_ARCH"
+          python3 -m venv "$RUNNER_TEMP/cmcr-venv"
+          echo "$RUNNER_TEMP/cmcr-venv/bin" >> "$GITHUB_PATH"
+          py="$RUNNER_TEMP/cmcr-venv/bin/python"
+          "$py" -m pip install --only-binary=:all: --index-url https://download.pytorch.org/whl/cpu 'torch==2.9.1+cpu'
+          "$py" -m pip install --only-binary=:all: 'numpy==2.5.5' 'scipy==1.18.1'
+          "$py" -m pip check
+          "$py" -c 'import platform, torch; print(platform.machine(), platform.python_version(), torch.__version__); assert torch.version.cuda is None'
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run both short training checks
+        run: |
+          python -m experiments.spiking_smoke --steps 2 --seeds 0
+          python -m experiments.icosphere_routing --freq 4 8 16 --steps 2 --seeds 0
+      - name: Run bounded x86 toy experiment
+        if: matrix.arch == 'x86_64'
+        run: python -m experiments.icosphere_routing --freq 4 8 16 --steps 120 --seeds 0 1
