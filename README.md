@@ -1,24 +1,23 @@
 # Continuous Multimodal Cognitive Reservoir (CMCR)
 
-CMCR is an exploratory research project investigating a continuously evolving, spatially structured dynamical medium as a common state substrate for multimodal robotic cognition.
+Can a small recurrent controller remember a cue, coordinate a body and decide when to ask a larger model for help? CMCR tests this question with one continuously evolving state, four spatial interfaces and an optional language or vision-language model.
 
-## Research question
+![One spherical medium with four contact patches](docs/images/sphere.svg)
 
-Can a recurrent medium on a sphere, with heterogeneous intrinsic timescales and spatially distributed input/output ports, preserve and integrate useful information across asynchronous sensory streams better than comparable non-spatial recurrent models?
+**Documentation branch · research design · 24 December 2026.** Start with the [illustrated guide](docs/index.md) or [обзор на русском](docs/overview_ru.md). This branch contains design documents and the site build. Experimental code lives on [separate branches](docs/evidence.md).
 
-Continuous evolution is an engineering property, not evidence of consciousness, agency, or indefinite memory. The sphere is a hypothesis to be tested, not a prerequisite for useful cognition.
+| Reader question | Guide |
+| --- | --- |
+| Why a thick spherical wall? | [Functional architecture](docs/functional_architecture.md) |
+| What crosses each interface? | [Robot and dialogue contracts](docs/interfaces.md) |
+| What should we build first? | [Roadmap and decisions](docs/development_roadmap.md) |
+| What evidence exists? | [Pilot results and limitations](docs/evidence.md) |
+| How do I run the site? | [Local build and CI](docs/site_build.md) |
 
-## Milestone M0 — digital dynamical sphere
+## Original M0 research question
 
-- Simulate a sparse recurrent medium of 4,096–16,384 nodes in PyTorch.
-- Characterize decay, perturbation response, resonance, stability, possible attractors, and information retention.
-- Compare with random ESNs, topology/timescale ablations, multimodal LSTM and causal Transformer baselines.
-- Start with synthetic asynchronous vision, audio, proprioception and text-like streams; no pretrained models, hardware or robot control in M0.
+Can heterogeneous time constants and spatially distributed ports improve delayed recall and cross-modal association against comparable recurrent controls? Start with 4,096–16,384 simulated nodes and synthetic streams. Continuous activity alone establishes neither memory nor consciousness.
 
-## Documents
-
-- [Literature review and positioning](docs/literature.md)
-- [M0 architecture and interfaces](docs/m0-design.md)
-- [M0 experimental protocol and acceptance criteria](docs/m0-experiments.md)
-
-Status: **research and design draft**, 2026-12-18. No empirical performance results yet. The initial design reconstructs the previous M0 specification from available discussion; proposed engineering defaults and thresholds remain reviewable.
+- [Literature review](docs/literature.md)
+- [M0 surface model](docs/m0-design.md)
+- [Experimental protocol and acceptance criteria](docs/m0-experiments.md)

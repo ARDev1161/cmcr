@@ -1,0 +1,6 @@
+@media (min-width: 82em) {
+  .content { max-width: 68rem; width: auto; flex: 1; min-width: 0; }
+  .main { justify-content: center; }
+}
+article img[src*=".svg"] { width: 100%; border-radius: 12px; }
+article p { line-height: 1.62; }
